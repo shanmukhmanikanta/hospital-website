@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>City Hospital</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, sans-serif;
+        }
+
+        body {
+            background-color: #f4f8fb;
+        }
+
+        header {
+            background-color: #0077b6;
+            color: white;
+            padding: 20px;
+            text-align: center;
+        }
+
+        nav {
+            background-color: #023e8a;
+            padding: 10px;
+            text-align: center;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 0 15px;
+            font-weight: bold;
+        }
+
+        .hero {
+            text-align: center;
+            padding: 60px 20px;
+            background: #caf0f8;
+        }
+
+        .hero h1 {
+            color: #023e8a;
+            margin-bottom: 10px;
+        }
+
+        .hero p {
+            font-size: 18px;
+            color: #333;
+        }
+
+        .services {
+            padding: 40px 20px;
+            text-align: center;
+        }
+
+        .services h2 {
+            margin-bottom: 20px;
+            color: #023e8a;
+        }
+
+        .service-box {
+            display: inline-block;
+            width: 250px;
+            background: white;
+            padding: 20px;
+            margin: 10px;
+            border-radius: 10px;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+        }
+
+        .doctors {
+            background: white;
+            padding: 40px 20px;
+            text-align: center;
+        }
+
+        .doctor-card {
+            display: inline-block;
+            width: 250px;
+            margin: 10px;
+            padding: 20px;
+            border: 1px solid #ddd;
+            border-radius: 10px;
+        }
+
+        .contact {
+            background: #caf0f8;
+            padding: 40px 20px;
+            text-align: center;
+        }
+
+        footer {
+            background: #023e8a;
+            color: white;
+            text-align: center;
+            padding: 15px;
+        }
+
+        button {
+            background: #0077b6;
+            color: white;
+            border: none;
+            padding: 10px 20px;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background: #005f8a;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>City Hospital</h1>
+        <p>Care for Life, Every Day</p>
+    </header>
+
+    <nav>
+        <a href="#">Home</a>
+        <a href="#">Services</a>
+        <a href="#">Doctors</a>
+        <a href="#">Appointments</a>
+        <a href="#">Contact</a>
+    </nav>
+
+    <section class="hero">
+        <h1>Welcome to City Hospital</h1>
+        <p>Providing quality healthcare with experienced doctors and modern facilities.</p>
+        <br>
+        <button>Book Appointment</button>
+    </section>
+
+    <section class="services">
+        <h2>Our Services</h2>
+
+        <div class="service-box">
+            <h3>Emergency Care</h3>
+            <p>24/7 emergency medical services.</p>
+        </div>
+
+        <div class="service-box">
+            <h3>Cardiology</h3>
+            <p>Expert heart care and diagnostics.</p>
+        </div>
+
+        <div class="service-box">
+            <h3>Pediatrics</h3>
+            <p>Specialized healthcare for children.</p>
+        </div>
+    </section>
+
+    <section class="doctors">
+        <h2>Our Doctors</h2>
+
+        <div class="doctor-card">
+            <h3>Dr. John Smith</h3>
+            <p>Cardiologist</p>
+        </div>
+
+        <div class="doctor-card">
+            <h3>Dr. Sarah Johnson</h3>
+            <p>Pediatrician</p>
+        </div>
+
+        <div class="doctor-card">
+            <h3>Dr. Michael Brown</h3>
+            <p>General Physician</p>
+        </div>
+    </section>
+
+    <section class="contact">
+        <h2>Contact Us</h2>
+        <p>📍 123 Health Street, City</p>
+        <p>📞 +91 98765 43210</p>
+        <p>✉ info@cityhospital.com</p>
+    </section>
+
+    <footer>
+        <p>&copy; 2026 City Hospital. All Rights Reserved.</p>
+    </footer>
+
+</body>
+</html>
